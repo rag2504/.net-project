@@ -1,0 +1,14 @@
+﻿
+
+namespace WebApplication1.Models
+{
+    public class Department
+    {
+        public int DepartmentID { get; set; }
+        public string DepartmentName { get; set; }
+
+        public DateTime Created { get; set; }
+        public DateTime Modified { get; set; }
+
+    }
+}
