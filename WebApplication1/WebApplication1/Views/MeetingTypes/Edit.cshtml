@@ -1,0 +1,72 @@
+@model WebApplication1.Models.MOM_MeetingType
+
+@{
+    ViewData["Title"] = "Edit Meeting Type";
+}
+
+<div class="pagetitle">
+    <h1>Edit Meeting Type</h1>
+    <nav>
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="@Url.Action("Index", "Home")">Home</a></li>
+            <li class="breadcrumb-item"><a href="@Url.Action("Index", "MeetingTypes")">Meeting Types</a></li>
+            <li class="breadcrumb-item active">Edit</li>
+        </ol>
+    </nav>
+</div>
+
+<section class="section">
+    <div class="row">
+        <div class="col-lg-8">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">Edit Meeting Type Information</h5>
+
+                    <form asp-action="Edit" method="post">
+                        @Html.AntiForgeryToken()
+                        <input asp-for="MeetingTypeID" type="hidden">
+                        <input asp-for="Created" type="hidden">
+                        
+                        <div class="row mb-3">
+                            <label class="col-sm-3 col-form-label">Type ID</label>
+                            <div class="col-sm-9">
+                                <input type="text" class="form-control" value="@Model?.MeetingTypeID" readonly>
+                            </div>
+                        </div>
+
+                        <div class="row mb-3">
+                            <label asp-for="MeetingTypeName" class="col-sm-3 col-form-label">Type Name</label>
+                            <div class="col-sm-9">
+                                <input asp-for="MeetingTypeName" type="text" class="form-control" required>
+                                <span asp-validation-for="MeetingTypeName" class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <div class="row mb-3">
+                            <label asp-for="Remarks" class="col-sm-3 col-form-label">Remarks</label>
+                            <div class="col-sm-9">
+                                <textarea asp-for="Remarks" class="form-control" rows="4" required></textarea>
+                                <span asp-validation-for="Remarks" class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <div class="row mb-3">
+                            <div class="col-sm-9 offset-sm-3">
+                                <button type="submit" class="btn btn-primary">
+                                    <i class="bi bi-check-circle"></i> Update Meeting Type
+                                </button>
+                                <a href="@Url.Action("Index", "MeetingTypes")" class="btn btn-secondary">
+                                    <i class="bi bi-arrow-left"></i> Back to List
+                                </a>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

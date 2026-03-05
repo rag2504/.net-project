@@ -1,0 +1,99 @@
+@model WebApplication1.Models.Department
+
+@{
+    ViewData["Title"] = "Edit Department";
+}
+
+<div class="pagetitle">
+    <h1>Edit Department</h1>
+    <nav>
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="@Url.Action("Index", "Home")">Home</a></li>
+            <li class="breadcrumb-item"><a href="@Url.Action("Index", "Department")">Departments</a></li>
+            <li class="breadcrumb-item active">Edit</li>
+        </ol>
+    </nav>
+</div>
+
+<section class="section">
+    <div class="row">
+        <div class="col-lg-8">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">Edit Department Information</h5>
+
+                    <!-- General Form Elements -->
+                    <form asp-action="Edit" method="post">
+                        @Html.AntiForgeryToken()
+                        <input asp-for="DepartmentID" type="hidden">
+                        
+                        <div class="row mb-3">
+                            <label class="col-sm-3 col-form-label">Department ID</label>
+                            <div class="col-sm-9">
+                                <input type="text" class="form-control" value="@Model?.DepartmentID" readonly>
+                            </div>
+                        </div>
+
+                        <div class="row mb-3">
+                            <label asp-for="DepartmentName" class="col-sm-3 col-form-label">Department Name</label>
+                            <div class="col-sm-9">
+                                <input asp-for="DepartmentName" type="text" class="form-control" placeholder="Enter department name" required>
+                                <span asp-validation-for="DepartmentName" class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <div class="row mb-3">
+                            <label class="col-sm-3 col-form-label">Created Date</label>
+                            <div class="col-sm-9">
+                                <input type="text" class="form-control" value="@Model?.Created.ToString("yyyy-MM-dd")" readonly>
+                            </div>
+                        </div>
+
+                        <div class="row mb-3">
+                            <label class="col-sm-3 col-form-label">Modified Date</label>
+                            <div class="col-sm-9">
+                                <input type="text" class="form-control" value="@DateTime.Now.ToString("yyyy-MM-dd")" readonly>
+                                <small class="form-text text-muted">This will be updated automatically</small>
+                            </div>
+                        </div>
+
+                        <div class="row mb-3">
+                            <div class="col-sm-9 offset-sm-3">
+                                <button type="submit" class="btn btn-primary">
+                                    <i class="bi bi-check-circle"></i> Update Department
+                                </button>
+                                <a href="@Url.Action("Details", "Department", new { id = Model?.DepartmentID })" class="btn btn-info">
+                                    <i class="bi bi-eye"></i> View Details
+                                </a>
+                                <a href="@Url.Action("Index", "Department")" class="btn btn-secondary">
+                                    <i class="bi bi-arrow-left"></i> Back to List
+                                </a>
+                            </div>
+                        </div>
+                    </form>
+                    <!-- End General Form Elements -->
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">Edit Guidelines</h5>
+                    <div class="alert alert-warning">
+                        <h6><i class="bi bi-exclamation-triangle"></i> Important</h6>
+                        <ul class="mb-0">
+                            <li>Changes will affect all related records</li>
+                            <li>Department name should remain unique</li>
+                            <li>Modified date will be updated automatically</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

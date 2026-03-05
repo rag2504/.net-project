@@ -1,0 +1,97 @@
+@model WebApplication1.Models.MeetingMember
+
+@{
+    ViewData["Title"] = "Add Meeting Member";
+}
+
+<div class="pagetitle">
+    <h1>Add Meeting Member</h1>
+    <nav>
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="@Url.Action("Index", "Home")">Home</a></li>
+            <li class="breadcrumb-item"><a href="@Url.Action("Index", "Members")">Meeting Members</a></li>
+            <li class="breadcrumb-item active">Add Member</li>
+        </ol>
+    </nav>
+</div>
+
+<section class="section">
+    <div class="row">
+        <div class="col-lg-8">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">Meeting Member Information</h5>
+
+                    <form asp-action="Create" method="post">
+                        @Html.AntiForgeryToken()
+                        
+                        <div class="row mb-3">
+                            <label asp-for="MeetingID" class="col-sm-3 col-form-label">Meeting</label>
+                            <div class="col-sm-9">
+                                <select asp-for="MeetingID" class="form-select" asp-items="ViewBag.Meetings" required>
+                                    <option value="">Select Meeting</option>
+                                </select>
+                                <span asp-validation-for="MeetingID" class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <div class="row mb-3">
+                            <label asp-for="StaffID" class="col-sm-3 col-form-label">Staff Member</label>
+                            <div class="col-sm-9">
+                                <select asp-for="StaffID" class="form-select" asp-items="ViewBag.Staffs" required>
+                                    <option value="">Select Staff Member</option>
+                                </select>
+                                <span asp-validation-for="StaffID" class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <div class="row mb-3">
+                            <label asp-for="IsPresent" class="col-sm-3 col-form-label">Attendance</label>
+                            <div class="col-sm-9">
+                                <div class="form-check form-switch">
+                                    <input asp-for="IsPresent" class="form-check-input" type="checkbox">
+                                    <label class="form-check-label" asp-for="IsPresent">Mark as Present</label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row mb-3">
+                            <label asp-for="Remarks" class="col-sm-3 col-form-label">Remarks</label>
+                            <div class="col-sm-9">
+                                <textarea asp-for="Remarks" class="form-control" rows="3" placeholder="Additional notes"></textarea>
+                                <span asp-validation-for="Remarks" class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <div class="row mb-3">
+                            <div class="col-sm-9 offset-sm-3">
+                                <button type="submit" class="btn btn-primary">
+                                    <i class="bi bi-check-circle"></i> Add Member
+                                </button>
+                                <a href="@Url.Action("Index", "Members")" class="btn btn-secondary">
+                                    <i class="bi bi-arrow-left"></i> Back to List
+                                </a>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">Instructions</h5>
+                    <div class="alert alert-info">
+                        <h6><i class="bi bi-info-circle"></i> Note</h6>
+                        <p class="mb-0">Select a meeting and staff member to add them as an attendee. Mark attendance status and add any relevant remarks.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

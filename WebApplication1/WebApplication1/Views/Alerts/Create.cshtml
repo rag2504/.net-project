@@ -1,0 +1,179 @@
+@{
+    ViewData["Title"] = "Create Alert";
+}
+
+<div class="pagetitle">
+    <h1>Create System Alert</h1>
+    <nav>
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="@Url.Action("Index", "Home")">Home</a></li>
+            <li class="breadcrumb-item"><a href="@Url.Action("Index", "Alerts")">Alerts</a></li>
+            <li class="breadcrumb-item active">Create</li>
+        </ol>
+    </nav>
+</div>
+
+<section class="section">
+    <div class="row">
+        <div class="col-lg-8">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">Alert Information</h5>
+
+                    <!-- Alert Create Form -->
+                    <form asp-action="Create" method="post">
+                        <div class="row mb-3">
+                            <label class="col-sm-3 col-form-label">Alert Type</label>
+                            <div class="col-sm-9">
+                                <select class="form-select" required>
+                                    <option value="">Select Alert Type</option>
+                                    <option value="meeting_reminder">Meeting Reminder</option>
+                                    <option value="system_alert">System Alert</option>
+                                    <option value="meeting_cancelled">Meeting Cancelled</option>
+                                    <option value="new_meeting">New Meeting</option>
+                                    <option value="venue_change">Venue Change</option>
+                                    <option value="document_upload">Document Upload</option>
+                                    <option value="staff_update">Staff Update</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="row mb-3">
+                            <label class="col-sm-3 col-form-label">Message</label>
+                            <div class="col-sm-9">
+                                <textarea class="form-control" rows="4" placeholder="Enter alert message" required></textarea>
+                            </div>
+                        </div>
+
+                        <div class="row mb-3">
+                            <label class="col-sm-3 col-form-label">Priority Level</label>
+                            <div class="col-sm-9">
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="priority" id="low" value="low">
+                                    <label class="form-check-label" for="low">
+                                        <span class="badge bg-success">Low</span>
+                                    </label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="priority" id="medium" value="medium" checked>
+                                    <label class="form-check-label" for="medium">
+                                        <span class="badge bg-info">Medium</span>
+                                    </label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="priority" id="high" value="high">
+                                    <label class="form-check-label" for="high">
+                                        <span class="badge bg-warning">High</span>
+                                    </label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="priority" id="critical" value="critical">
+                                    <label class="form-check-label" for="critical">
+                                        <span class="badge bg-danger">Critical</span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row mb-3">
+                            <label class="col-sm-3 col-form-label">Target Audience</label>
+                            <div class="col-sm-9">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="allUsers" checked>
+                                    <label class="form-check-label" for="allUsers">
+                                        All Users
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="specificDept">
+                                    <label class="form-check-label" for="specificDept">
+                                        Specific Department
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="meetingMembers">
+                                    <label class="form-check-label" for="meetingMembers">
+                                        Meeting Members Only
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row mb-3">
+                            <label class="col-sm-3 col-form-label">Schedule Alert</label>
+                            <div class="col-sm-9">
+                                <div class="form-check form-switch">
+                                    <input class="form-check-input" type="checkbox" id="scheduleAlert">
+                                    <label class="form-check-label" for="scheduleAlert">
+                                        Schedule for later
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row mb-3" id="scheduleSection" style="display: none;">
+                            <label class="col-sm-3 col-form-label">Schedule Date & Time</label>
+                            <div class="col-sm-9">
+                                <input type="datetime-local" class="form-control">
+                            </div>
+                        </div>
+
+                        <div class="text-center">
+                            <button type="submit" class="btn btn-primary">
+                                <i class="bi bi-bell-fill"></i> Create Alert
+                            </button>
+                            <a href="@Url.Action("Index", "Alerts")" class="btn btn-secondary">
+                                <i class="bi bi-x-circle"></i> Cancel
+                            </a>
+                        </div>
+                    </form><!-- End Alert Create Form -->
+
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">Alert Guidelines</h5>
+                    <div class="alert alert-info">
+                        <h6><i class="bi bi-info-circle"></i> Instructions</h6>
+                        <ul class="mb-0">
+                            <li>Choose appropriate alert type</li>
+                            <li>Write clear, concise messages</li>
+                            <li>Set correct priority level</li>
+                            <li>Select target audience</li>
+                            <li>Schedule if needed</li>
+                        </ul>
+                    </div>
+
+                    <div class="card mt-3">
+                        <div class="card-body">
+                            <h6 class="card-title">Priority Levels</h6>
+                            <small class="text-muted">
+                                <strong>Low:</strong> General information<br>
+                                <strong>Medium:</strong> Important updates<br>
+                                <strong>High:</strong> Urgent notifications<br>
+                                <strong>Critical:</strong> Emergency alerts
+                            </small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    <script>
+        // Show/hide schedule section based on checkbox
+        document.getElementById('scheduleAlert').addEventListener('change', function() {
+            const scheduleSection = document.getElementById('scheduleSection');
+            if (this.checked) {
+                scheduleSection.style.display = 'block';
+            } else {
+                scheduleSection.style.display = 'none';
+            }
+        });
+    </script>
+}

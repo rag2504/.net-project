@@ -1,0 +1,80 @@
+@model WebApplication1.Models.Department
+
+@{
+    ViewData["Title"] = "Create Department";
+}
+
+<div class="pagetitle">
+    <h1>Create Department</h1>
+    <nav>
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="@Url.Action("Index", "Home")">Home</a></li>
+            <li class="breadcrumb-item"><a href="@Url.Action("Index", "Department")">Departments</a></li>
+            <li class="breadcrumb-item active">Create</li>
+        </ol>
+    </nav>
+</div>
+
+<section class="section">
+    <div class="row">
+        <div class="col-lg-8">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">Department Information</h5>
+
+                    <!-- General Form Elements -->
+                    <form asp-action="Create" method="post">
+                        @Html.AntiForgeryToken()
+                        <div class="row mb-3">
+                            <label asp-for="DepartmentName" class="col-sm-3 col-form-label">Department Name</label>
+                            <div class="col-sm-9">
+                                <input asp-for="DepartmentName" type="text" class="form-control" placeholder="Enter department name" required>
+                                <span asp-validation-for="DepartmentName" class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <div class="row mb-3">
+                            <label class="col-sm-3 col-form-label">Created Date</label>
+                            <div class="col-sm-9">
+                                <input type="text" class="form-control" value="@DateTime.Now.ToString("yyyy-MM-dd")" readonly>
+                                <small class="form-text text-muted">This will be set automatically</small>
+                            </div>
+                        </div>
+
+                        <div class="row mb-3">
+                            <div class="col-sm-9 offset-sm-3">
+                                <button type="submit" class="btn btn-primary">
+                                    <i class="bi bi-check-circle"></i> Create Department
+                                </button>
+                                <a href="@Url.Action("Index", "Department")" class="btn btn-secondary">
+                                    <i class="bi bi-arrow-left"></i> Back to List
+                                </a>
+                            </div>
+                        </div>
+                    </form>
+                    <!-- End General Form Elements -->
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">Instructions</h5>
+                    <div class="alert alert-info">
+                        <h6><i class="bi bi-info-circle"></i> Guidelines</h6>
+                        <ul class="mb-0">
+                            <li>Department name should be unique</li>
+                            <li>Use descriptive names for better identification</li>
+                            <li>Created and modified dates are set automatically</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

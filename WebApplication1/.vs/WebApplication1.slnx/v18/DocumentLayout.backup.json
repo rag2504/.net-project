@@ -3,48 +3,48 @@
   "WorkspaceRootPath": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|c:\\study material\\sem-6\\. net\\project\\webapplication1\\webapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|c:\\study material\\sem-6\\. net\\project\\webapplication1\\webapplication1\\views\\department\\depttable.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\views\\department\\depttable.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|c:\\study material\\sem-6\\. net\\project\\webapplication1\\webapplication1\\views\\department\\meetings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\views\\department\\meetings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|c:\\study material\\sem-6\\. net\\project\\webapplication1\\webapplication1\\views\\department\\member.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\views\\department\\member.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|c:\\study material\\sem-6\\. net\\project\\webapplication1\\webapplication1\\views\\department\\staff.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\views\\department\\staff.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|c:\\study material\\sem-6\\. net\\project\\webapplication1\\webapplication1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|c:\\study material\\sem-6\\. net\\project\\webapplication1\\webapplication1\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|c:\\study material\\sem-6\\. net\\project\\webapplication1\\webapplication1\\views\\home\\components_alerts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\views\\home\\components_alerts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|c:\\study material\\sem-6\\. net\\project\\webapplication1\\webapplication1\\models\\mom_department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\models\\mom_department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|c:\\study material\\sem-6\\. net\\project\\webapplication1\\webapplication1\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|c:\\study material\\sem-6\\. net\\project\\webapplication1\\webapplication1\\models\\mom_staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\models\\mom_staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|c:\\study material\\sem-6\\. net\\project\\webapplication1\\webapplication1\\models\\mom_meetingmember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\models\\mom_meetingmember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|c:\\study material\\sem-6\\. net\\project\\webapplication1\\webapplication1\\models\\mom_meetings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\models\\mom_meetings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|c:\\study material\\sem-6\\. net\\project\\webapplication1\\webapplication1\\models\\mom_meetingtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\models\\mom_meetingtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|c:\\study material\\sem-6\\. net\\project\\webapplication1\\webapplication1\\models\\mom_meetingvenue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\models\\mom_meetingvenue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|c:\\study material\\sem-6\\. net\\project\\webapplication1\\webapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|c:\\study material\\sem-6\\. net\\project\\webapplication1\\webapplication1\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|c:\\study material\\sem-6\\. net\\project\\webapplication1\\webapplication1\\views\\home\\mainpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\views\\home\\mainpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|c:\\study material\\sem-6\\. net\\project\\webapplication1\\webapplication1\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|c:\\study material\\sem-6\\. net\\project\\webapplication1\\webapplication1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -54,24 +54,121 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "DeptTable.cshtml",
-              "DocumentMoniker": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\WebApplication1\\Views\\Department\\DeptTable.cshtml",
-              "RelativeDocumentMoniker": "WebApplication1\\Views\\Department\\DeptTable.cshtml",
-              "ToolTip": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\WebApplication1\\Views\\Department\\DeptTable.cshtml",
-              "RelativeToolTip": "WebApplication1\\Views\\Department\\DeptTable.cshtml",
-              "ViewState": "AgIAALoCAAAAAAAAAAAcwMwCAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-30T05:22:20.537Z",
-              "IsPinned": true
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\WebApplication1\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\WebApplication1\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T05:21:05.524Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\WebApplication1\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\DepartmentController.cs",
+              "ToolTip": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\WebApplication1\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAgwIsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T04:40:17.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\WebApplication1\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\WebApplication1\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T04:52:35.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MOM_MeetingMember.cs",
+              "DocumentMoniker": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\WebApplication1\\Models\\MOM_MeetingMember.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\MOM_MeetingMember.cs",
+              "ToolTip": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\WebApplication1\\Models\\MOM_MeetingMember.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\MOM_MeetingMember.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T07:12:12.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MOM_Staff.cs",
+              "DocumentMoniker": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\WebApplication1\\Models\\MOM_Staff.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\MOM_Staff.cs",
+              "ToolTip": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\WebApplication1\\Models\\MOM_Staff.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\MOM_Staff.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T07:11:45.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MOM_Meetings.cs",
+              "DocumentMoniker": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\WebApplication1\\Models\\MOM_Meetings.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\MOM_Meetings.cs",
+              "ToolTip": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\WebApplication1\\Models\\MOM_Meetings.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\MOM_Meetings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T07:11:14.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MOM_Department.cs",
+              "DocumentMoniker": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\WebApplication1\\Models\\MOM_Department.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\MOM_Department.cs",
+              "ToolTip": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\WebApplication1\\Models\\MOM_Department.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\MOM_Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T07:10:06.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MOM_MeetingVenue.cs",
+              "DocumentMoniker": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\WebApplication1\\Models\\MOM_MeetingVenue.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\MOM_MeetingVenue.cs",
+              "ToolTip": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\WebApplication1\\Models\\MOM_MeetingVenue.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\MOM_MeetingVenue.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T07:10:51.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MOM_MeetingType.cs",
+              "DocumentMoniker": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\WebApplication1\\Models\\MOM_MeetingType.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\MOM_MeetingType.cs",
+              "ToolTip": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\WebApplication1\\Models\\MOM_MeetingType.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\MOM_MeetingType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T07:07:06.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\WebApplication1\\Program.cs",
               "RelativeDocumentMoniker": "WebApplication1\\Program.cs",
@@ -79,72 +176,11 @@
               "RelativeToolTip": "WebApplication1\\Program.cs",
               "ViewState": "AgIAABMAAAAAAAAAAAAIwB0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-01T07:02:49.598Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-01T07:02:49.598Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Meetings.cshtml",
-              "DocumentMoniker": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\WebApplication1\\Views\\Department\\Meetings.cshtml",
-              "RelativeDocumentMoniker": "WebApplication1\\Views\\Department\\Meetings.cshtml",
-              "ToolTip": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\WebApplication1\\Views\\Department\\Meetings.cshtml",
-              "RelativeToolTip": "WebApplication1\\Views\\Department\\Meetings.cshtml",
-              "ViewState": "AgIAALoCAAAAAAAAAAAcwMwCAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-30T05:41:34.337Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Member.cshtml",
-              "DocumentMoniker": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\WebApplication1\\Views\\Department\\Member.cshtml",
-              "RelativeDocumentMoniker": "WebApplication1\\Views\\Department\\Member.cshtml",
-              "ToolTip": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\WebApplication1\\Views\\Department\\Member.cshtml",
-              "RelativeToolTip": "WebApplication1\\Views\\Department\\Member.cshtml",
-              "ViewState": "AgIAALoCAAAAAAAAAAAcwMwCAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-30T05:40:59.722Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Staff.cshtml",
-              "DocumentMoniker": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\WebApplication1\\Views\\Department\\Staff.cshtml",
-              "RelativeDocumentMoniker": "WebApplication1\\Views\\Department\\Staff.cshtml",
-              "ToolTip": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\WebApplication1\\Views\\Department\\Staff.cshtml",
-              "RelativeToolTip": "WebApplication1\\Views\\Department\\Staff.cshtml",
-              "ViewState": "AgIAALoCAAAAAAAAAAAcwMwCAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-30T05:40:05.893Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "DepartmentController.cs",
-              "DocumentMoniker": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\WebApplication1\\Controllers\\DepartmentController.cs",
-              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\DepartmentController.cs",
-              "ToolTip": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\WebApplication1\\Controllers\\DepartmentController.cs",
-              "RelativeToolTip": "WebApplication1\\Controllers\\DepartmentController.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAADwvxYAAAAkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-30T05:18:00.776Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "components_alerts.cshtml",
-              "DocumentMoniker": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\WebApplication1\\Views\\Home\\components_alerts.cshtml",
-              "RelativeDocumentMoniker": "WebApplication1\\Views\\Home\\components_alerts.cshtml",
-              "ToolTip": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\WebApplication1\\Views\\Home\\components_alerts.cshtml",
-              "RelativeToolTip": "WebApplication1\\Views\\Home\\components_alerts.cshtml",
-              "ViewState": "AgIAAAwBAAAAAAAAAAAAABMBAAAkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-30T05:05:38.506Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 10,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\WebApplication1\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "WebApplication1\\Views\\Shared\\_Layout.cshtml",
@@ -153,42 +189,6 @@
               "ViewState": "AgIAAOUAAAAAAAAAAAAAAOUAAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-12-30T04:50:35.214Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "MainPage.cshtml",
-              "DocumentMoniker": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\WebApplication1\\Views\\Home\\MainPage.cshtml",
-              "RelativeDocumentMoniker": "WebApplication1\\Views\\Home\\MainPage.cshtml",
-              "ToolTip": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\WebApplication1\\Views\\Home\\MainPage.cshtml",
-              "RelativeToolTip": "WebApplication1\\Views\\Home\\MainPage.cshtml",
-              "ViewState": "AgIAAHMCAAAAAAAAAAAAAHwCAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-30T04:53:00.859Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\WebApplication1\\Views\\Home\\Index.cshtml",
-              "RelativeDocumentMoniker": "WebApplication1\\Views\\Home\\Index.cshtml",
-              "ToolTip": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\WebApplication1\\Views\\Home\\Index.cshtml",
-              "RelativeToolTip": "WebApplication1\\Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAAEwAAAAAAAAAAAAwwFYAAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-30T04:43:59.596Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\WebApplication1\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\HomeController.cs",
-              "ToolTip": "C:\\STUDY MATERIAL\\SEM-6\\. NET\\project\\WebApplication1\\WebApplication1\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "WebApplication1\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAwwBIAAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-30T04:43:37.391Z"
             }
           ]
         }

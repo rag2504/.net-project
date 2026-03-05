@@ -1,0 +1,98 @@
+@model WebApplication1.Models.MeetingVenue
+
+@{
+    ViewData["Title"] = "Create Meeting Venue";
+}
+
+<div class="pagetitle">
+    <h1>Create Meeting Venue</h1>
+    <nav>
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="@Url.Action("Index", "Home")">Home</a></li>
+            <li class="breadcrumb-item"><a href="@Url.Action("Index", "MeetingVenues")">Meeting Venues</a></li>
+            <li class="breadcrumb-item active">Create</li>
+        </ol>
+    </nav>
+</div>
+
+<section class="section">
+    <div class="row">
+        <div class="col-lg-8">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">Venue Information</h5>
+
+                    @if (!ViewData.ModelState.IsValid)
+                    {
+                        <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                            <h6><i class="bi bi-exclamation-triangle"></i> Validation Errors:</h6>
+                            <ul>
+                                @foreach (var error in ViewData.ModelState.Values.SelectMany(v => v.Errors))
+                                {
+                                    <li>@error.ErrorMessage</li>
+                                }
+                            </ul>
+                            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                        </div>
+                    }
+
+                    <!-- Venue Create Form -->
+                    <form asp-action="Create" method="post">
+                        @Html.AntiForgeryToken()
+                        
+                        <div class="row mb-3">
+                            <label asp-for="MeetingVenueName" class="col-sm-3 col-form-label">Venue Name</label>
+                            <div class="col-sm-9">
+                                <input asp-for="MeetingVenueName" type="text" class="form-control" placeholder="Enter venue name (e.g., Conference Room A, Board Room)" required>
+                                <span asp-validation-for="MeetingVenueName" class="text-danger"></span>
+                                <small class="form-text text-muted">You can include details like capacity, location, and equipment in the venue name</small>
+                            </div>
+                        </div>
+
+                        <div class="text-center">
+                            <button type="submit" class="btn btn-primary">
+                                <i class="bi bi-geo-alt-fill"></i> Create Venue
+                            </button>
+                            <a href="@Url.Action("Index", "MeetingVenues")" class="btn btn-secondary">
+                                <i class="bi bi-x-circle"></i> Cancel
+                            </a>
+                        </div>
+                    </form><!-- End Venue Create Form -->
+
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">Venue Guidelines</h5>
+                    <div class="alert alert-info">
+                        <h6><i class="bi bi-info-circle"></i> Instructions</h6>
+                        <ul class="mb-0">
+                            <li>Use descriptive venue names</li>
+                            <li>Include capacity, location, and equipment details in the name</li>
+                            <li>Be specific to help users identify the right venue</li>
+                        </ul>
+                    </div>
+
+                    <div class="card mt-3">
+                        <div class="card-body">
+                            <h6 class="card-title">Naming Examples</h6>
+                            <small class="text-muted">
+                                • Conference Room A - 20 people, Floor 3, Building A, Projector<br>
+                                • Board Room - 15 people, Floor 5, Smart TV<br>
+                                • Training Room - 40 people, Floor 2, Multiple Screens<br>
+                                • Virtual Meeting - Zoom, Teams
+                            </small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

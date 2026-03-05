@@ -1,0 +1,96 @@
+<!-- Alerts Table -->
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h5 class="card-title">System Alerts</h5>
+    <a href="@Url.Action("Create", "Alerts")" class="btn btn-primary">
+        <i class="bi bi-bell-fill"></i> Create New Alert
+    </a>
+</div>
+
+<table class="table datatable">
+    <thead>
+        <tr>
+            <th>Alert ID</th>
+            <th>Alert Type</th>
+            <th>Message</th>
+            <th>Priority</th>
+            <th>Created Date</th>
+            <th>Status</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>ALT001</td>
+            <td>Meeting Reminder</td>
+            <td>Weekly standup meeting in 30 minutes</td>
+            <td><span class="badge bg-info">Medium</span></td>
+            <td>2026/01/06 09:30</td>
+            <td><span class="badge bg-success">Active</span></td>
+            <td><button class="btn btn-sm btn-primary">View</button></td>
+        </tr>
+        <tr>
+            <td>ALT002</td>
+            <td>System Alert</td>
+            <td>Meeting room booking system maintenance</td>
+            <td><span class="badge bg-warning">High</span></td>
+            <td>2026/01/06 08:00</td>
+            <td><span class="badge bg-success">Active</span></td>
+            <td><button class="btn btn-sm btn-primary">View</button></td>
+        </tr>
+        <tr>
+            <td>ALT003</td>
+            <td>Meeting Cancelled</td>
+            <td>Marketing campaign review meeting cancelled</td>
+            <td><span class="badge bg-danger">High</span></td>
+            <td>2026/01/05 16:45</td>
+            <td><span class="badge bg-secondary">Read</span></td>
+            <td><button class="btn btn-sm btn-primary">View</button></td>
+        </tr>
+        <tr>
+            <td>ALT004</td>
+            <td>New Meeting</td>
+            <td>Emergency board meeting scheduled</td>
+            <td><span class="badge bg-danger">Critical</span></td>
+            <td>2026/01/06 07:15</td>
+            <td><span class="badge bg-success">Active</span></td>
+            <td><button class="btn btn-sm btn-primary">View</button></td>
+        </tr>
+        <tr>
+            <td>ALT005</td>
+            <td>Venue Change</td>
+            <td>Conference Room A moved to Board Room</td>
+            <td><span class="badge bg-info">Medium</span></td>
+            <td>2026/01/05 14:20</td>
+            <td><span class="badge bg-secondary">Read</span></td>
+            <td><button class="btn btn-sm btn-primary">View</button></td>
+        </tr>
+        <tr>
+            <td>ALT006</td>
+            <td>Document Upload</td>
+            <td>Meeting minutes uploaded for MTG002</td>
+            <td><span class="badge bg-success">Low</span></td>
+            <td>2026/01/05 11:30</td>
+            <td><span class="badge bg-secondary">Read</span></td>
+            <td><button class="btn btn-sm btn-primary">View</button></td>
+        </tr>
+        <tr>
+            <td>ALT007</td>
+            <td>Staff Update</td>
+            <td>New staff member added to IT Department</td>
+            <td><span class="badge bg-success">Low</span></td>
+            <td>2026/01/04 15:45</td>
+            <td><span class="badge bg-secondary">Read</span></td>
+            <td><button class="btn btn-sm btn-primary">View</button></td>
+        </tr>
+        <tr>
+            <td>ALT008</td>
+            <td>Meeting Reminder</td>
+            <td>Budget review meeting tomorrow at 10 AM</td>
+            <td><span class="badge bg-info">Medium</span></td>
+            <td>2026/01/04 17:00</td>
+            <td><span class="badge bg-secondary">Read</span></td>
+            <td><button class="btn btn-sm btn-primary">View</button></td>
+        </tr>
+    </tbody>
+</table>
+<!-- End Alerts Table -->
